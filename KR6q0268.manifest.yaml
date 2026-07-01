@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6q0268/v1
+canonical_location: https://kanripo.org/bkk/KR6q0268/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 百丈懷海禪師語錄（四家語錄卷二）
+  identifiers:
+    alt_id:
+    - X69n1322
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1322.xml
+    old_id: X69n1322
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0268_000.yaml, hash: 'sha256:ec52b1c423382d344fc8a9a858976488dbfbc70a613b45f99db4b1bc35134e3a'}
+  - {seq: 1, filename: KR6q0268_001.yaml, hash: 'sha256:439425a9404271fa9523d3a86e1a1ae913975f210b5f070c9933f957343a8fc9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6q0268_001.markers.yaml, hash: 'sha256:757a49221263de1ef676f5d1f70198e29f29b5a7ca4e02608c97a08ab19b4dac'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0268_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 2234
+  label: 洪州百丈山大智禪師語錄
+  type: juan
+  level: 1
+hash: sha256:46903f160a896a38eedb9f275e80656e3ecc49266e05e8bcda98432487690572
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
